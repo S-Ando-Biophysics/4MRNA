@@ -25,7 +25,7 @@ Instructions for installing and using the software are provided in [**Installati
 
 ## News
 
-- 4MRNA was updated on October 10, 2026. The latest version is **v2.6.0**.
+- 4MRNA was updated on October 21, 2026. The latest version is **v2.6.1**.
 
 - For details, please see the Changelog.
 
