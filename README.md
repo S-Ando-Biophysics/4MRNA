@@ -100,7 +100,7 @@ In addition, please install and set up the following external software in advanc
 
 | Name | Website |
 | :----- | :----- |
-| 3DNA | http://forum.x3dna.org/site-announcements/download-instructions/ |
+| 3DNA | https://github.com/x3dna-dssr/x3dna-v2.4 |
 | Phenix | https://phenix-online.org/download |
 | Phaser | https://www.ccp4.ac.uk/download |
 
@@ -114,15 +114,14 @@ After registering on the official website (forum) and receiving approval, you wi
     # Assume that "x3dna-v2.4-linux-64bit.tar.gz" has been downloaded to "C:\Users\name\Downloads".
     
     sudo apt update
-    sudo apt install ruby
-    sudo su
-    cd /usr/local
-    mv /mnt/c/Users/name/Downloads/x3dna-v2.4-linux-64bit.tar.gz .
-    tar pzxvf x3dna-v2.4-linux-64bit.tar.gz
-    cd x3dna-v2.4/bin
+    sudo apt install git build-essential ruby
+    cd ~
+    git clone https://github.com/x3dna-dssr/x3dna-v2.4.git
+    cd ~/x3dna-v2.4/src
+    make
+    cd ~/x3dna-v2.4/bin
     ./x3dna_setup
-    exit
-    echo 'export X3DNA=/usr/local/x3dna-v2.4' >> ~/.bashrc
+    echo 'export X3DNA="$HOME/x3dna-v2.4"' >> ~/.bashrc
     echo 'export PATH="$X3DNA/bin:$PATH"' >> ~/.bashrc
     source ~/.bashrc
 
